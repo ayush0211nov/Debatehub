@@ -1,0 +1,4 @@
+class student{
+    int rollNo;
+    
+}
